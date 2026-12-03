@@ -9,4 +9,6 @@ Toponymy associated with the Ila lineage in India.
 
 ![Identified topography possibly related with the ancient Ila dynasty.](ila_topography.jpg)
 
+[Google Earth link to the full map](https://earth.google.com/earth/d/1BP-WKO00jPwZswG1hIwWj1yIF_QiG3jy?usp=sharing)
+
 
