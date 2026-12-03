@@ -7,4 +7,6 @@ The core analysis relies on the comparative study of retroflex sounds. To read t
 
 Toponymy associated with the Ila lineage in India.
 
+![Identified topography possibly related with the ancient Ila dynasty.](ila_topography.jpg)
+
 
